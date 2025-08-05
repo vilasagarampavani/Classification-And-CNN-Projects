@@ -1,0 +1,8 @@
+10.Clothing Type Classifier (Extended Fashion Dataset) 
+ Project Statement: 
+ Classify clothing types like jeans, sarees, t-shirts, jackets, etc. 
+ Goal: 
+ Go beyond Fashion MNIST to classify real-world colored apparel. 
+ Dataset: 
+ You can create a custom dataset or use extended fashion datasets on Kaggle. 
+ ---------------------------
